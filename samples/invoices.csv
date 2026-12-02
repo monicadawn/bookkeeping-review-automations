@@ -1,0 +1,3 @@
+invoice_id,customer,vendor,amount,due_date,status
+INV-001,Example Client,Example Vendor,125.00,2027-01-01,open
+INV-002,Sample Client,Other Vendor,250.00,2027-01-20,open
